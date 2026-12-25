@@ -59,4 +59,3 @@ payload:
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,openai
-  - URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
